@@ -1,0 +1,1040 @@
+{
+  "source": "https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data",
+  "dataset": "Austin Reese, Craigslist historical listings (CC0)",
+  "source_sha256": "729dc4d4d87013d6ec0645b79041b04b98f42f06794a94acfbb3dabffb613151",
+  "date_start": "2026-09",
+  "date_end": "2026-11",
+  "sampling_seed": 2027,
+  "audit": {
+    "raw_rows": 295451,
+    "unique_listing_ids": 295451,
+    "valid_price": 276618,
+    "valid_mileage": 270926,
+    "valid_year_date": 263103,
+    "eligible_rows": 255834,
+    "sample_rows": 30000
+  },
+  "metrics": {
+    "count": 30000,
+    "median_price": 12995.0,
+    "mean_price": 17403.141166666668,
+    "median_mileage": 110370.0,
+    "median_age": 11.0,
+    "price_mileage_corr": -0.5383391389185662,
+    "price_age_corr": -0.42362718534510185
+  },
+  "groups": {
+    "manufacturer": [
+      {
+        "manufacturer": "acura",
+        "listings": 283,
+        "median_price": 10995.0,
+        "mean_price": 13288.46,
+        "median_mileage": 131976.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "alfa-romeo",
+        "listings": 36,
+        "median_price": 14999.0,
+        "mean_price": 15987.97,
+        "median_mileage": 73242.0,
+        "median_age": 8.0
+      },
+      {
+        "manufacturer": "aston-martin",
+        "listings": 5,
+        "median_price": 46995.0,
+        "mean_price": 51051.6,
+        "median_mileage": 32350.0,
+        "median_age": 21.0
+      },
+      {
+        "manufacturer": "audi",
+        "listings": 536,
+        "median_price": 11995.0,
+        "mean_price": 15516.79,
+        "median_mileage": 95265.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "bmw",
+        "listings": 1025,
+        "median_price": 12495.0,
+        "mean_price": 18459.0,
+        "median_mileage": 93868.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "buick",
+        "listings": 282,
+        "median_price": 7247.0,
+        "mean_price": 8954.98,
+        "median_mileage": 121084.5,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "cadillac",
+        "listings": 358,
+        "median_price": 13822.5,
+        "mean_price": 20885.61,
+        "median_mileage": 97000.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "chevrolet",
+        "listings": 3248,
+        "median_price": 13700.0,
+        "mean_price": 17111.44,
+        "median_mileage": 116378.5,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "chrysler",
+        "listings": 440,
+        "median_price": 9900.0,
+        "mean_price": 15849.18,
+        "median_mileage": 101884.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "datsun",
+        "listings": 3,
+        "median_price": 12500.0,
+        "mean_price": 10833.33,
+        "median_mileage": 122803.0,
+        "median_age": 45.0
+      },
+      {
+        "manufacturer": "dodge",
+        "listings": 801,
+        "median_price": 8999.0,
+        "mean_price": 13636.07,
+        "median_mileage": 111082.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "ferrari",
+        "listings": 1,
+        "median_price": 86685.0,
+        "mean_price": 86685.0,
+        "median_mileage": 42914.0,
+        "median_age": 14.0
+      },
+      {
+        "manufacturer": "fiat",
+        "listings": 49,
+        "median_price": 7500.0,
+        "mean_price": 9141.22,
+        "median_mileage": 81112.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "ford",
+        "listings": 5386,
+        "median_price": 15000.0,
+        "mean_price": 21032.93,
+        "median_mileage": 115316.5,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "gmc",
+        "listings": 1104,
+        "median_price": 19000.0,
+        "mean_price": 25966.66,
+        "median_mileage": 113114.5,
+        "median_age": 9.0
+      },
+      {
+        "manufacturer": "harley-davidson",
+        "listings": 9,
+        "median_price": 14500.0,
+        "mean_price": 13685.78,
+        "median_mileage": 45000.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "honda",
+        "listings": 1824,
+        "median_price": 11925.0,
+        "mean_price": 13967.57,
+        "median_mileage": 119609.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "hyundai",
+        "listings": 701,
+        "median_price": 7995.0,
+        "mean_price": 10502.49,
+        "median_mileage": 106500.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "infiniti",
+        "listings": 217,
+        "median_price": 9600.0,
+        "mean_price": 10444.71,
+        "median_mileage": 121558.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "jaguar",
+        "listings": 91,
+        "median_price": 11000.0,
+        "mean_price": 13421.04,
+        "median_mileage": 85775.0,
+        "median_age": 13.0
+      },
+      {
+        "manufacturer": "jeep",
+        "listings": 1485,
+        "median_price": 12500.0,
+        "mean_price": 14826.44,
+        "median_mileage": 104801.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "kia",
+        "listings": 630,
+        "median_price": 8995.0,
+        "mean_price": 11495.66,
+        "median_mileage": 103385.0,
+        "median_age": 9.0
+      },
+      {
+        "manufacturer": "land rover",
+        "listings": 2,
+        "median_price": 4000.0,
+        "mean_price": 4000.0,
+        "median_mileage": 154500.0,
+        "median_age": 18.5
+      },
+      {
+        "manufacturer": "lexus",
+        "listings": 537,
+        "median_price": 13499.0,
+        "mean_price": 16748.98,
+        "median_mileage": 128000.0,
+        "median_age": 15.0
+      },
+      {
+        "manufacturer": "lincoln",
+        "listings": 195,
+        "median_price": 9900.0,
+        "mean_price": 13476.65,
+        "median_mileage": 105721.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "mazda",
+        "listings": 387,
+        "median_price": 10900.0,
+        "mean_price": 13109.31,
+        "median_mileage": 105000.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "mercedes-benz",
+        "listings": 1074,
+        "median_price": 12967.0,
+        "mean_price": 18370.54,
+        "median_mileage": 95883.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "mercury",
+        "listings": 36,
+        "median_price": 4450.0,
+        "mean_price": 7058.53,
+        "median_mileage": 124774.5,
+        "median_age": 21.0
+      },
+      {
+        "manufacturer": "mini",
+        "listings": 182,
+        "median_price": 8497.0,
+        "mean_price": 12316.42,
+        "median_mileage": 89306.5,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "mitsubishi",
+        "listings": 137,
+        "median_price": 10950.0,
+        "mean_price": 12604.55,
+        "median_mileage": 103824.0,
+        "median_age": 9.0
+      },
+      {
+        "manufacturer": "morgan",
+        "listings": 1,
+        "median_price": 57500.0,
+        "mean_price": 57500.0,
+        "median_mileage": 20400.0,
+        "median_age": 33.0
+      },
+      {
+        "manufacturer": "nissan",
+        "listings": 1627,
+        "median_price": 8900.0,
+        "mean_price": 10580.88,
+        "median_mileage": 110561.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "pontiac",
+        "listings": 62,
+        "median_price": 5950.0,
+        "mean_price": 9180.95,
+        "median_mileage": 125400.0,
+        "median_age": 20.0
+      },
+      {
+        "manufacturer": "porsche",
+        "listings": 199,
+        "median_price": 23995.0,
+        "mean_price": 29770.49,
+        "median_mileage": 78796.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "ram",
+        "listings": 1540,
+        "median_price": 23999.0,
+        "mean_price": 26632.1,
+        "median_mileage": 113175.0,
+        "median_age": 9.0
+      },
+      {
+        "manufacturer": "rover",
+        "listings": 254,
+        "median_price": 16993.0,
+        "mean_price": 22875.67,
+        "median_mileage": 90653.0,
+        "median_age": 8.5
+      },
+      {
+        "manufacturer": "saturn",
+        "listings": 27,
+        "median_price": 2900.0,
+        "mean_price": 4116.07,
+        "median_mileage": 130000.0,
+        "median_age": 18.0
+      },
+      {
+        "manufacturer": "subaru",
+        "listings": 1199,
+        "median_price": 11995.0,
+        "mean_price": 13063.19,
+        "median_mileage": 112194.0,
+        "median_age": 10.0
+      },
+      {
+        "manufacturer": "tesla",
+        "listings": 202,
+        "median_price": 23772.5,
+        "mean_price": 27037.03,
+        "median_mileage": 85085.0,
+        "median_age": 6.0
+      },
+      {
+        "manufacturer": "toyota",
+        "listings": 2925,
+        "median_price": 15491.0,
+        "mean_price": 18699.72,
+        "median_mileage": 122874.0,
+        "median_age": 12.0
+      },
+      {
+        "manufacturer": "volkswagen",
+        "listings": 603,
+        "median_price": 8995.0,
+        "mean_price": 10728.98,
+        "median_mileage": 109652.0,
+        "median_age": 11.0
+      },
+      {
+        "manufacturer": "volvo",
+        "listings": 297,
+        "median_price": 10500.0,
+        "mean_price": 16545.62,
+        "median_mileage": 103000.0,
+        "median_age": 10.0
+      }
+    ],
+    "state": [
+      {
+        "state": "AK",
+        "listings": 180,
+        "median_price": 23298.0,
+        "mean_price": 23807.72,
+        "median_mileage": 86103.5,
+        "median_age": 8.0
+      },
+      {
+        "state": "AL",
+        "listings": 100,
+        "median_price": 18899.0,
+        "mean_price": 21623.11,
+        "median_mileage": 123096.0,
+        "median_age": 9.0
+      },
+      {
+        "state": "AR",
+        "listings": 96,
+        "median_price": 10350.0,
+        "mean_price": 16507.94,
+        "median_mileage": 130000.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "AZ",
+        "listings": 1410,
+        "median_price": 15000.0,
+        "mean_price": 19795.54,
+        "median_mileage": 105510.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "CA",
+        "listings": 5863,
+        "median_price": 13995.0,
+        "mean_price": 17308.46,
+        "median_mileage": 103650.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "CO",
+        "listings": 1273,
+        "median_price": 12999.0,
+        "mean_price": 19474.81,
+        "median_mileage": 109226.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "CT",
+        "listings": 220,
+        "median_price": 9999.0,
+        "mean_price": 16463.55,
+        "median_mileage": 122010.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "DC",
+        "listings": 267,
+        "median_price": 8475.0,
+        "mean_price": 12188.96,
+        "median_mileage": 110845.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "DE",
+        "listings": 20,
+        "median_price": 5447.5,
+        "mean_price": 9878.45,
+        "median_mileage": 132533.5,
+        "median_age": 18.5
+      },
+      {
+        "state": "FL",
+        "listings": 1500,
+        "median_price": 9999.0,
+        "mean_price": 14736.31,
+        "median_mileage": 117412.5,
+        "median_age": 11.0
+      },
+      {
+        "state": "GA",
+        "listings": 376,
+        "median_price": 9992.5,
+        "mean_price": 15764.53,
+        "median_mileage": 119162.5,
+        "median_age": 11.0
+      },
+      {
+        "state": "HI",
+        "listings": 516,
+        "median_price": 23844.0,
+        "mean_price": 26480.56,
+        "median_mileage": 56639.5,
+        "median_age": 7.0
+      },
+      {
+        "state": "IA",
+        "listings": 139,
+        "median_price": 13995.0,
+        "mean_price": 15738.53,
+        "median_mileage": 101895.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "ID",
+        "listings": 311,
+        "median_price": 15775.0,
+        "mean_price": 17952.03,
+        "median_mileage": 110910.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "IL",
+        "listings": 432,
+        "median_price": 7992.5,
+        "mean_price": 11465.55,
+        "median_mileage": 129831.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "IN",
+        "listings": 117,
+        "median_price": 10950.0,
+        "mean_price": 15434.22,
+        "median_mileage": 108392.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "KS",
+        "listings": 83,
+        "median_price": 11888.0,
+        "mean_price": 15837.58,
+        "median_mileage": 130347.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "KY",
+        "listings": 76,
+        "median_price": 10850.0,
+        "mean_price": 16441.29,
+        "median_mileage": 137701.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "LA",
+        "listings": 95,
+        "median_price": 14800.0,
+        "mean_price": 18277.31,
+        "median_mileage": 103000.0,
+        "median_age": 9.0
+      },
+      {
+        "state": "MA",
+        "listings": 520,
+        "median_price": 11374.5,
+        "mean_price": 14226.12,
+        "median_mileage": 114229.5,
+        "median_age": 11.0
+      },
+      {
+        "state": "MD",
+        "listings": 114,
+        "median_price": 6500.0,
+        "mean_price": 11760.75,
+        "median_mileage": 130618.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "ME",
+        "listings": 159,
+        "median_price": 11375.0,
+        "mean_price": 15381.22,
+        "median_mileage": 115128.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "MI",
+        "listings": 465,
+        "median_price": 11000.0,
+        "mean_price": 15781.06,
+        "median_mileage": 119663.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "MN",
+        "listings": 790,
+        "median_price": 12995.0,
+        "mean_price": 15719.08,
+        "median_mileage": 120720.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "MO",
+        "listings": 516,
+        "median_price": 13337.0,
+        "mean_price": 17227.38,
+        "median_mileage": 130751.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "MS",
+        "listings": 40,
+        "median_price": 14740.0,
+        "mean_price": 19318.58,
+        "median_mileage": 113713.0,
+        "median_age": 9.0
+      },
+      {
+        "state": "MT",
+        "listings": 279,
+        "median_price": 20700.0,
+        "mean_price": 28538.88,
+        "median_mileage": 97320.0,
+        "median_age": 9.0
+      },
+      {
+        "state": "NC",
+        "listings": 501,
+        "median_price": 10500.0,
+        "mean_price": 15899.27,
+        "median_mileage": 123456.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "ND",
+        "listings": 64,
+        "median_price": 18985.0,
+        "mean_price": 19714.94,
+        "median_mileage": 131997.0,
+        "median_age": 8.0
+      },
+      {
+        "state": "NE",
+        "listings": 175,
+        "median_price": 17950.0,
+        "mean_price": 22631.79,
+        "median_mileage": 89000.0,
+        "median_age": 8.0
+      },
+      {
+        "state": "NH",
+        "listings": 244,
+        "median_price": 12995.0,
+        "mean_price": 17876.77,
+        "median_mileage": 115944.5,
+        "median_age": 10.0
+      },
+      {
+        "state": "NJ",
+        "listings": 409,
+        "median_price": 7495.0,
+        "mean_price": 9820.09,
+        "median_mileage": 129078.0,
+        "median_age": 13.0
+      },
+      {
+        "state": "NM",
+        "listings": 398,
+        "median_price": 17997.5,
+        "mean_price": 24750.23,
+        "median_mileage": 102587.5,
+        "median_age": 10.0
+      },
+      {
+        "state": "NV",
+        "listings": 605,
+        "median_price": 13995.0,
+        "mean_price": 16840.74,
+        "median_mileage": 101787.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "NY",
+        "listings": 1088,
+        "median_price": 9772.5,
+        "mean_price": 12146.53,
+        "median_mileage": 116582.5,
+        "median_age": 11.0
+      },
+      {
+        "state": "OH",
+        "listings": 605,
+        "median_price": 8995.0,
+        "mean_price": 13901.97,
+        "median_mileage": 122000.0,
+        "median_age": 12.0
+      },
+      {
+        "state": "OK",
+        "listings": 323,
+        "median_price": 12500.0,
+        "mean_price": 17728.64,
+        "median_mileage": 121000.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "OR",
+        "listings": 3297,
+        "median_price": 14650.0,
+        "mean_price": 18897.29,
+        "median_mileage": 105018.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "PA",
+        "listings": 567,
+        "median_price": 10500.0,
+        "mean_price": 14011.04,
+        "median_mileage": 111006.0,
+        "median_age": 12.0
+      },
+      {
+        "state": "RI",
+        "listings": 98,
+        "median_price": 10099.5,
+        "mean_price": 11952.43,
+        "median_mileage": 119433.5,
+        "median_age": 12.0
+      },
+      {
+        "state": "SC",
+        "listings": 187,
+        "median_price": 11000.0,
+        "mean_price": 15414.61,
+        "median_mileage": 119931.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "SD",
+        "listings": 63,
+        "median_price": 13950.0,
+        "mean_price": 19027.63,
+        "median_mileage": 101350.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "TN",
+        "listings": 270,
+        "median_price": 14299.5,
+        "mean_price": 18723.83,
+        "median_mileage": 116500.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "TX",
+        "listings": 1616,
+        "median_price": 10995.0,
+        "mean_price": 16063.93,
+        "median_mileage": 120000.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "UT",
+        "listings": 49,
+        "median_price": 25695.0,
+        "mean_price": 28173.51,
+        "median_mileage": 75100.0,
+        "median_age": 14.0
+      },
+      {
+        "state": "VA",
+        "listings": 296,
+        "median_price": 9990.0,
+        "mean_price": 13440.62,
+        "median_mileage": 122086.5,
+        "median_age": 13.0
+      },
+      {
+        "state": "VT",
+        "listings": 118,
+        "median_price": 14747.0,
+        "mean_price": 19324.54,
+        "median_mileage": 95685.5,
+        "median_age": 9.0
+      },
+      {
+        "state": "WA",
+        "listings": 2515,
+        "median_price": 15999.0,
+        "mean_price": 21099.48,
+        "median_mileage": 103030.0,
+        "median_age": 10.0
+      },
+      {
+        "state": "WI",
+        "listings": 492,
+        "median_price": 8995.0,
+        "mean_price": 12298.52,
+        "median_mileage": 125000.0,
+        "median_age": 12.0
+      },
+      {
+        "state": "WV",
+        "listings": 33,
+        "median_price": 12990.0,
+        "mean_price": 17347.18,
+        "median_mileage": 125000.0,
+        "median_age": 11.0
+      },
+      {
+        "state": "WY",
+        "listings": 30,
+        "median_price": 29178.0,
+        "mean_price": 30429.83,
+        "median_mileage": 110056.0,
+        "median_age": 12.0
+      }
+    ],
+    "body_type": [
+      {
+        "body_type": "bus",
+        "listings": 37,
+        "median_price": 15000.0,
+        "mean_price": 18085.92,
+        "median_mileage": 140000.0,
+        "median_age": 13.0
+      },
+      {
+        "body_type": "convertible",
+        "listings": 663,
+        "median_price": 14995.0,
+        "mean_price": 21196.03,
+        "median_mileage": 74400.0,
+        "median_age": 19.0
+      },
+      {
+        "body_type": "coupe",
+        "listings": 949,
+        "median_price": 13777.0,
+        "mean_price": 19698.2,
+        "median_mileage": 88562.0,
+        "median_age": 14.0
+      },
+      {
+        "body_type": "hatchback",
+        "listings": 1072,
+        "median_price": 8222.5,
+        "mean_price": 10632.79,
+        "median_mileage": 105271.0,
+        "median_age": 11.0
+      },
+      {
+        "body_type": "mini-van",
+        "listings": 846,
+        "median_price": 13500.0,
+        "mean_price": 19287.07,
+        "median_mileage": 106234.0,
+        "median_age": 10.5
+      },
+      {
+        "body_type": "offroad",
+        "listings": 32,
+        "median_price": 10500.0,
+        "mean_price": 13347.88,
+        "median_mileage": 140147.0,
+        "median_age": 21.0
+      },
+      {
+        "body_type": "other",
+        "listings": 1127,
+        "median_price": 14995.0,
+        "mean_price": 18382.04,
+        "median_mileage": 105184.0,
+        "median_age": 10.0
+      },
+      {
+        "body_type": "pickup",
+        "listings": 4592,
+        "median_price": 19989.0,
+        "mean_price": 24961.57,
+        "median_mileage": 118204.5,
+        "median_age": 10.0
+      },
+      {
+        "body_type": "sedan",
+        "listings": 5747,
+        "median_price": 8950.0,
+        "mean_price": 11680.4,
+        "median_mileage": 111000.0,
+        "median_age": 11.0
+      },
+      {
+        "body_type": "suv",
+        "listings": 9616,
+        "median_price": 11999.0,
+        "mean_price": 15305.59,
+        "median_mileage": 110239.5,
+        "median_age": 10.0
+      },
+      {
+        "body_type": "truck",
+        "listings": 2258,
+        "median_price": 26000.0,
+        "mean_price": 28623.12,
+        "median_mileage": 114770.5,
+        "median_age": 12.0
+      },
+      {
+        "body_type": "unknown",
+        "listings": 1192,
+        "median_price": 8500.0,
+        "mean_price": 12298.3,
+        "median_mileage": 126000.0,
+        "median_age": 13.0
+      },
+      {
+        "body_type": "van",
+        "listings": 1209,
+        "median_price": 15900.0,
+        "mean_price": 20047.23,
+        "median_mileage": 108015.0,
+        "median_age": 9.0
+      },
+      {
+        "body_type": "wagon",
+        "listings": 660,
+        "median_price": 9995.0,
+        "mean_price": 11155.35,
+        "median_mileage": 115000.0,
+        "median_age": 11.0
+      }
+    ],
+    "mileage_band": [
+      {
+        "mileage_band": "0\u201324,999",
+        "listings": 1974,
+        "median_price": 34900.0,
+        "mean_price": 40876.23,
+        "median_mileage": 12027.5,
+        "median_age": 2.0
+      },
+      {
+        "mileage_band": "100\u2013149,999",
+        "listings": 10043,
+        "median_price": 10899.0,
+        "mean_price": 13313.52,
+        "median_mileage": 123458.0,
+        "median_age": 11.0
+      },
+      {
+        "mileage_band": "150,000+",
+        "listings": 7200,
+        "median_price": 6800.0,
+        "mean_price": 8966.51,
+        "median_mileage": 179537.0,
+        "median_age": 15.0
+      },
+      {
+        "mileage_band": "25\u201349,999",
+        "listings": 2466,
+        "median_price": 26763.5,
+        "mean_price": 30932.06,
+        "median_mileage": 38504.5,
+        "median_age": 4.0
+      },
+      {
+        "mileage_band": "50\u201374,999",
+        "listings": 3437,
+        "median_price": 19950.0,
+        "mean_price": 23377.24,
+        "median_mileage": 63350.0,
+        "median_age": 8.0
+      },
+      {
+        "mileage_band": "75\u201399,999",
+        "listings": 4880,
+        "median_price": 15573.5,
+        "mean_price": 17727.85,
+        "median_mileage": 88845.5,
+        "median_age": 9.0
+      }
+    ],
+    "age_band": [
+      {
+        "age_band": "0\u20133",
+        "listings": 3182,
+        "median_price": 32995.0,
+        "mean_price": 39285.16,
+        "median_mileage": 27341.0,
+        "median_age": 2.0
+      },
+      {
+        "age_band": "13\u201320",
+        "listings": 7764,
+        "median_price": 7195.0,
+        "mean_price": 9596.95,
+        "median_mileage": 138912.5,
+        "median_age": 15.0
+      },
+      {
+        "age_band": "21+",
+        "listings": 3653,
+        "median_price": 7300.0,
+        "mean_price": 12672.2,
+        "median_mileage": 135987.0,
+        "median_age": 24.0
+      },
+      {
+        "age_band": "4\u20137",
+        "listings": 5587,
+        "median_price": 20900.0,
+        "mean_price": 23928.93,
+        "median_mileage": 87289.0,
+        "median_age": 6.0
+      },
+      {
+        "age_band": "8\u201312",
+        "listings": 9814,
+        "median_price": 12500.0,
+        "mean_price": 14529.82,
+        "median_mileage": 114974.0,
+        "median_age": 10.0
+      }
+    ],
+    "condition": [
+      {
+        "condition": "excellent",
+        "listings": 8057,
+        "median_price": 12500.0,
+        "mean_price": 16109.64,
+        "median_mileage": 111545.0,
+        "median_age": 11.0
+      },
+      {
+        "condition": "fair",
+        "listings": 475,
+        "median_price": 3000.0,
+        "mean_price": 4194.62,
+        "median_mileage": 167000.0,
+        "median_age": 20.0
+      },
+      {
+        "condition": "good",
+        "listings": 5174,
+        "median_price": 8497.0,
+        "mean_price": 11318.05,
+        "median_mileage": 131380.0,
+        "median_age": 13.0
+      },
+      {
+        "condition": "like new",
+        "listings": 2013,
+        "median_price": 15000.0,
+        "mean_price": 20037.36,
+        "median_mileage": 89000.0,
+        "median_age": 9.0
+      },
+      {
+        "condition": "new",
+        "listings": 215,
+        "median_price": 17700.0,
+        "mean_price": 25605.62,
+        "median_mileage": 73344.0,
+        "median_age": 9.0
+      },
+      {
+        "condition": "salvage",
+        "listings": 66,
+        "median_price": 4974.5,
+        "mean_price": 10516.83,
+        "median_mileage": 96999.5,
+        "median_age": 12.0
+      },
+      {
+        "condition": "unknown",
+        "listings": 14000,
+        "median_price": 15995.0,
+        "mean_price": 20372.31,
+        "median_mileage": 103776.5,
+        "median_age": 10.0
+      }
+    ]
+  }
+}

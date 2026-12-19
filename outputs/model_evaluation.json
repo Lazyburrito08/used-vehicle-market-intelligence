@@ -1,0 +1,9 @@
+{
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "baseline_mae_usd": 10296.8035,
+  "ridge_mae_usd": 6880.593973620252,
+  "ridge_rmse_usd": 13486.712299778565,
+  "ridge_r2": 0.21173821454446662,
+  "scope": "Random holdout of one historical sample; no causal or future-price claim. Repeated vehicles across listings may leak across split."
+}
